@@ -4,4 +4,4 @@
 Автор: Сысуев. Н.Д.
 Содержание папки:
 - ISTbd1_readme.txt
-- Otchet.docx
+- ISTbd11_LR_2_Sysuev.docx
